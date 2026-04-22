@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "target": "esnext",
+    "module": "NodeNext",
+    "checkJs": true,
+    "incremental": true,
+    "noEmit": false,
+    "strict": false,
+    "strictNullChecks": true,
+    "verbatimModuleSyntax": true,
+    "moduleResolution": "NodeNext",
+    "noImplicitAny": false,
+    "types": [
+      "node"
+    ],
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "declarationMap": true,
+    "lib": [
+      "esnext"
+    ]
+  },
+  "include": [
+    "../../test/language/reserved-words/**/*"
+  ]
+}

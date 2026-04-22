@@ -1,0 +1,10 @@
+{
+  "name": "tsgo-reserved-words-repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@types/node": "^20.19.39",
+    "@typescript/native-preview": "beta",
+    "typescript": "~6.0.3"
+  }
+}
